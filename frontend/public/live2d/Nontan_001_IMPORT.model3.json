@@ -1,0 +1,10 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "Nontan_001_IMPORT.moc3",
+		"Textures": [
+			"Nontan_001_IMPORT.512/texture_00.png"
+		],
+		"DisplayInfo": "Nontan_001_IMPORT.cdi3.json"
+	}
+}
